@@ -1,0 +1,21 @@
+order_id,date,product_id,customer_name,quantity,unit_price,total,region,status
+1001,2024-01-15,P001,Alice Johnson,2,299.99,599.98,North,completed
+1002,2024-01-22,P003,  Bob Martinez  ,1,49.99,49.99,South,completed
+1003,2024-02-03,P002,Carol Williams,3,149.99,449.97,East,completed
+1004,2024-02-14,P005,David Brown,1,19.99,19.99,West,pending
+1005,2024-03-01,P001,Eva Davis,2,299.99,599.98,North,completed
+1006,2024-03-18,P004,Frank Wilson,5,79.99,399.95,South,completed
+1007,2024-04-05,P002,  Grace Lee  ,1,149.99,149.99,East,cancelled
+1008,2024-04-20,P003,Henry Taylor,4,49.99,199.96,West,completed
+1009,2024-05-10,P001,Irene Anderson,1,299.99,299.99,North,completed
+1010,2024-05-28,P005,Jack Thomas,10,19.99,199.90,South,pending
+1011,2024-06-15,P004,Karen Jackson,2,79.99,159.98,East,completed
+1012,2024-07-03,P002,Leo White,1,149.99,149.99,West,completed
+1013,2024-07-19,P003,Maria Harris,3,49.99,149.97,North,completed
+1014,2024-08-08,P001,,2,299.99,599.98,South,completed
+1015,2024-08-25,P005,Nancy Clark,7,19.99,139.93,East,pending
+1016,2024-09-12,P004,Oscar Lewis,,79.99,,West,cancelled
+1017,2024-10-01,P002,Patricia Robinson,1,149.99,149.99,North,completed
+1005,2024-03-01,P001,Eva Davis,2,299.99,599.98,North,completed
+1008,2024-04-20,P003,Henry Taylor,4,49.99,199.96,West,completed
+1020,2024-11-15,P003,  Quinn Adams  ,2,,99.98,South,completed
